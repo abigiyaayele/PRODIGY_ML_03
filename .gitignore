@@ -1,4 +1,4 @@
 data_dir/
-.github/
 .vscode/
-/venv
+venv/
+__pycache__/
